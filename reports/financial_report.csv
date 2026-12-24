@@ -1,0 +1,4 @@
+department,budget,actual,variance,execution_pct,over_budget
+Operations,10000,10500,500,105.0,True
+Training,4000,3700,-300,92.5,False
+IT,6000,6000,0,100.0,False
