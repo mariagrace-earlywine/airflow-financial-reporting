@@ -16,7 +16,7 @@ REPORT_FILE = BASE_DIR / "reports" / "financial_report.csv" #destination for the
 @dag(
     dag_id="financial_reporting_dag", # unique identifier for the DAG
     start_date=pendulum.datetime(
-        2026,12,20, tz="American/Indiana/Indianapolis"
+        2026,12,20, tz="America/Indiana/Indianapolis"
     ), # start date for the DAG
     ## schedule=None, # schedule interval for the DAG (None means it will not run on a schedule, we will trigger it manually)
     schedule="0 8 * * 1-5",
